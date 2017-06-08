@@ -18,3 +18,4 @@ Steps to conduct experiments on POC:
    Examples: Game Of Thrones, Friends, House Of Cards
 
 3. Click on any of the TV series displayed in the search results to view details of that particular TV Series.
+[[images/home-search.png]]
