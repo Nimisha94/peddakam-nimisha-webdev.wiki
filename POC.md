@@ -1,10 +1,10 @@
 The following is the link to the POC:
 
-[POC](https://palaparthi-webdev-summer17.herokuapp.com/POC)
+[POC](https://webdev-summer1-2017.herokuapp.com/POC)
 
 The following functionalities have been implemented:
 
-1. On the home page, top 9 trending TV series have ben retrieved from the Trakt API and the corresponding posters have been retrieved from TMDB API.
+1. On the home page, top 9 trending TV series have been retrieved from the Trakt API and the corresponding posters have been retrieved from TMDB API.
 
 2. Search functionality is implemented on Home and Search Page. The search results for a TV series have been retrieved from TMDB API.
 
@@ -12,7 +12,7 @@ The following functionalities have been implemented:
 
 Steps to conduct experiments on POC:
 
-1. Navigate to [this](https://palaparthi-webdev-summer17.herokuapp.com/POC) link.
+1. Navigate to [this](https://webdev-summer1-2017.herokuapp.com/POC) link.
 
 2. Enter a TV Series to be searched in the search bar.
    Examples: Game Of Thrones, Friends, House Of Cards
