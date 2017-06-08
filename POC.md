@@ -23,8 +23,13 @@ Below are the screen shots for the same:
 
 Home Page showing the trending shows and a Search option-
 
-
+[[images/home-search.png]]
 
 Search results page-
 
+[[images/seach-results.png]]
+
+Details page-
+
+[[images/details.png]]
 
