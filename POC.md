@@ -27,7 +27,7 @@ Home Page showing the trending shows and a Search option-
 
 Search results page-
 
-[[images/seach-results.png]]
+[[images/search-results.png]]
 
 Details page-
 
