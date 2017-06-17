@@ -22,6 +22,7 @@ Testing the prototype:
 2. Click on the search glyphicon on the navbar and enter "alice" in the search bar and search.
 3. List of profiles and TV shows appear in the next page.
 4. Look for alice's profile and click on it.
+5. In alice's profile page, her wishlist and watchedlist can be seen.
 5. In alice's profile page, click on the follow button to start following alice.
 
 1. Logout from bob's profile. Log in to alice's profile.
@@ -43,6 +44,25 @@ Testing the prototype:
 5. A page displaying the details of that TV show along with everyone's comments appears.
 6. Click on edit button for the comment to be edited to edit and save the edited comment.
 7. Once you refresh or go back to the comments page, the edited comment is shown.  
+8. To write a new comment, enter the comment in the text area and click on submit.
+9. The new comment is seen in the list of comments.
 
+1. Login to bob's profile.
+2. Search for a TV series in the search box.
+3. Click on the required TV series from the results displayed.
+4. A page with the details of that TV series is shown.
+5. Click on the heart symbol to add this series to the wishlist.
+6. The series appears in the wishlist section from the profile page.
+7. In the wishlist page, click on remove of a series to remove it from the wishlist.
+8. This series should not appear in the wishlist section anymore.
+
+1. Login to bob's profile.
+2. Search for a TV series in the search box.
+3. Click on the required TV series from the results displayed.
+4. A page with the details of that TV series is shown.
+5. Click on the list symbol to add this series to the watchedlist.
+6. The series appears in the watchedlist section from the profile page.
+7. In the watchedlist page, click on remove of a series to remove it from the watchedlist.
+8. This series should not appear in the watchedlist section anymore.
 
  
